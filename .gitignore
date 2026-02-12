@@ -1,0 +1,31 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+
+# Output files
+*.html
+*.inline.html
+
+# Temp
+temp/
+tmp/
